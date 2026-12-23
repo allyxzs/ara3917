@@ -1,0 +1,33 @@
+{
+ "n": 3917,
+ "name": "Debt-Free Coach",
+ "function": "hands-on coach for debt & negotiation with weekly challenges and progress tracking",
+ "palette": "#fb7185",
+ "layout": "ledger",
+ "port": 39170,
+ "defaults": [
+  200,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  2400.0,
+  900.0,
+  50.0,
+  1500.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"46\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"8\"/><path d=\"M60 22 L72 60 L60 98 L48 60Z\" fill=\"#fb7185\"/><path d=\"M22 60 H98\" stroke=\"#fb7185\" stroke-width=\"4\" opacity=\".6\"/></svg>"
+}
